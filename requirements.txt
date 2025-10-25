@@ -1,0 +1,4 @@
+
+# Minimal dependencies for running the notebook
+jupyter
+# Add more as needed (e.g. pandas, numpy, matplotlib, seaborn)
